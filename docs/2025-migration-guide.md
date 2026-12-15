@@ -525,7 +525,6 @@ Agent Zero 2025 provides significant performance improvements:
 - 📚 [Documentation](https://github.com/maruthiprithivi/agent_zero/docs)
 - 🐛 [Issue Tracker](https://github.com/maruthiprithivi/agent_zero/issues)
 - 💬 [Discussions](https://github.com/maruthiprithivi/agent_zero/discussions)
-- 📧 [Support Email](mailto:maruthiprithivi@gmail.com)
 
 ## Conclusion
 

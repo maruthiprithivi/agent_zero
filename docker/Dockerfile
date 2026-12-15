@@ -2,7 +2,7 @@
 FROM python:3.13-slim
 
 # Metadata
-LABEL maintainer="Maruthi Prithivi <maruthiprithivi@gmail.com>"
+LABEL maintainer="Maruthi Prithivi <7231702+maruthiprithivi@users.noreply.github.com>"
 LABEL description="Agent Zero ClickHouse MCP Server - 2025 Multi-IDE Edition"
 LABEL version="0.0.1"
 
